@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FileVault</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 22v-6a10 10 0 0 1 20 0v6" fill="none" stroke="currentColor" stroke-width="5"/><rect x="9" y="21" width="30" height="21" rx="4" fill="currentColor"/><circle cx="24" cy="29" r="3.4" fill="#042f2e"/><path d="M22.6 30h2.8l1 6h-4.8z" fill="#042f2e"/></svg>
+    <div><h1>FileVault</h1><p data-i18n="tagline"></p></div>
+  </div>
+  <div class="lang" role="group" aria-label="Language">
+    <button id="lang-en" type="button">EN</button>
+    <button id="lang-fa" type="button">فارسی</button>
+  </div>
+</header>
+<main>
+  <p class="warning" role="note" data-i18n="warningLost"></p>
+
+  <section class="panel">
+    <div class="row" role="group">
+      <button id="mode-lock" type="button" aria-pressed="true" data-i18n="modeLock"></button>
+      <button id="mode-unlock" type="button" aria-pressed="false" data-i18n="modeUnlock"></button>
+      <span id="engine" class="muted"></span>
+    </div>
+
+    <div id="drop" class="drop" tabindex="0" role="button">
+      <p class="drop-title" data-i18n="dropTitle"></p>
+      <p class="muted" data-i18n="dropHint"></p>
+      <button id="choose" type="button" data-i18n="chooseFile"></button>
+      <input id="file-input" type="file" hidden>
+    </div>
+    <p id="file-info" class="file-info muted" role="status"></p>
+    <p id="output-info" class="muted"></p>
+
+    <label for="password" data-i18n="password"></label>
+    <div class="row pw-row">
+      <input id="password" type="password" dir="ltr" autocomplete="new-password"
+             data-i18n-ph="passwordPh" spellcheck="false">
+      <button id="toggle-pw" type="button" data-i18n="show"></button>
+    </div>
+    <div id="strength-wrap">
+      <div class="row spread">
+        <span class="muted" data-i18n="strengthLabel"></span>
+        <span id="strength-text" class="muted"></span>
+      </div>
+      <div class="bar" aria-hidden="true"><div id="strength-bar"></div></div>
+      <p class="muted" data-i18n="strengthHint"></p>
+    </div>
+
+    <div id="confirm-wrap">
+      <label for="confirm" data-i18n="confirmPassword"></label>
+      <input id="confirm" type="password" dir="ltr" autocomplete="new-password" spellcheck="false">
+    </div>
+
+    <label id="compatible-wrap" class="row check">
+      <input id="compatible" type="checkbox">
+      <span data-i18n="compatible"></span>
+    </label>
+    <p id="compatible-hint" class="muted"></p>
+
+    <div class="row">
+      <button id="action" type="button" class="primary"></button>
+      <button id="clear" type="button" data-i18n="clear"></button>
+    </div>
+    <div id="progress-wrap" hidden>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" id="progress">
+        <div id="progress-bar"></div>
+      </div>
+      <p id="progress-text" class="muted"></p>
+    </div>
+    <p id="status" role="status"></p>
+  </section>
+
+  <section class="panel">
+    <h2 data-i18n="howTitle"></h2>
+    <ul class="tips">
+      <li data-i18n="tip1"></li>
+      <li data-i18n="tip2"></li>
+      <li data-i18n="tip3"></li>
+      <li data-i18n="tip4"></li>
+      <li data-i18n="tip5"></li>
+    </ul>
+  </section>
+</main>
+<footer><p class="muted" data-i18n="footer"></p></footer>
+<script src="vault.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

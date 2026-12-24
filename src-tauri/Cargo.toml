@@ -1,0 +1,20 @@
+[package]
+name = "filevault"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "FileVault — local file vault in Rust (Tauri): password-encrypt files, no account, no cloud. Bilingual EN/FA."
+
+[lib]
+name = "filevault_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+zeroize = "1"
+filevault-core = { path = "../crates/vault" }
