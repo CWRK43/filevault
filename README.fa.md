@@ -1,8 +1,16 @@
-# FileVault 🔒
+<div align="center">
 
-**خزانهٔ محلی فایل با Rust ‏(Tauri): فایل‌ها را با رمز قفل کنید، بدون حساب، بدون ابر. دوزبانهٔ انگلیسی/فارسی.**
+# FileVault
 
-[English](README.md) · نسخهٔ وب: <https://cwrk43.github.io/filevault/> · نسخهٔ دسکتاپ: بخش [Releases](https://github.com/CWRK43/filevault/releases)
+**خزانهٔ محلی فایل — فایل‌ها را روی دستگاه خودتان با رمز قفل کنید. بدون حساب، بدون ابر.**
+
+![Offline: 100% local](https://img.shields.io/badge/Offline-100%25_local-5ee0c0?style=flat-square&labelColor=0a0f1e) ![Languages: EN / FA](https://img.shields.io/badge/Languages-EN_%2F_FA-ffb454?style=flat-square&labelColor=0a0f1e) ![Built with: Rust + Tauri 2](https://img.shields.io/badge/Built_with-Rust_+_Tauri_2-ff7a59?style=flat-square&labelColor=0a0f1e) ![License: MIT](https://img.shields.io/badge/License-MIT-b9c4e8?style=flat-square&labelColor=0a0f1e) ![Desktop crypto: Argon2id + XChaCha20-Poly1305](https://img.shields.io/badge/Desktop_crypto-Argon2id_+_XChaCha20-Poly1305-34d399?style=flat-square&labelColor=0a0f1e)
+
+[🌐 نسخهٔ وب](https://cwrk43.github.io/filevault/) · [⬇ ریلیزهای دسکتاپ](https://github.com/CWRK43/filevault/releases) · [🧰 همهٔ ابزارهای CWRK43](https://cwrk43.github.io/) · [English](README.md)
+
+</div>
+
+---
 
 فایل را رها کنید، رمز بگذارید و یک فایل ‎.fvlt بگیرید که فقط همان رمز می‌تواند بازش کند. همه‌چیز روی دستگاه خودتان انجام می‌شود — بدون حساب، بدون ابر، بدون شبکه، بدون ردیابی.
 

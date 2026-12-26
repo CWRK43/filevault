@@ -1,8 +1,16 @@
-# FileVault 🔒
+<div align="center">
 
-**Local file vault in Rust (Tauri): password-encrypt files, no account, no cloud. Bilingual EN/FA.**
+# FileVault
 
-[فارسی](README.fa.md) · Web version: <https://cwrk43.github.io/filevault/> · Desktop: see [Releases](https://github.com/CWRK43/filevault/releases)
+**Local file vault — password-encrypt files on your own device. No account, no cloud.**
+
+![Offline: 100% local](https://img.shields.io/badge/Offline-100%25_local-5ee0c0?style=flat-square&labelColor=0a0f1e) ![Languages: EN / FA](https://img.shields.io/badge/Languages-EN_%2F_FA-ffb454?style=flat-square&labelColor=0a0f1e) ![Built with: Rust + Tauri 2](https://img.shields.io/badge/Built_with-Rust_+_Tauri_2-ff7a59?style=flat-square&labelColor=0a0f1e) ![License: MIT](https://img.shields.io/badge/License-MIT-b9c4e8?style=flat-square&labelColor=0a0f1e) ![Desktop crypto: Argon2id + XChaCha20-Poly1305](https://img.shields.io/badge/Desktop_crypto-Argon2id_+_XChaCha20-Poly1305-34d399?style=flat-square&labelColor=0a0f1e)
+
+[🌐 Web version](https://cwrk43.github.io/filevault/) · [⬇ Desktop releases](https://github.com/CWRK43/filevault/releases) · [🧰 All CWRK43 tools](https://cwrk43.github.io/) · [فارسی](README.fa.md)
+
+</div>
+
+---
 
 Drop a file, set a password, get a `.fvlt` file that only that password can open. Everything runs on your own device — no account, no cloud, no network, no telemetry.
 

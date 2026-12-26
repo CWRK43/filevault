@@ -10,7 +10,7 @@ for (const file of ["app.js", "vault.js", "styles.css"]) {
 }
 const pwaHead = [
   '<link rel="manifest" href="manifest.webmanifest">',
-  '<meta name="theme-color" content="#042f2e">',
+  '<meta name="theme-color" content="#0a0f1e">',
   '<link rel="icon" href="icon-192.png" type="image/png">',
   '<link rel="apple-touch-icon" href="apple-touch-icon.png">',
   '<meta name="description" content="FileVault — local file vault. Password-encrypt files, no account, no cloud. Bilingual EN/FA.">',
